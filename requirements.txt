@@ -1,0 +1,7 @@
+rawpy
+numpy
+opencv-python
+matplotlib
+ultralytics
+Pillow
+notebook
