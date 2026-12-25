@@ -8,19 +8,37 @@ Developed as an Image Processing coursework project in Computer Science, Faculty
 
 ### Before and After
 
-![Original image and final color-graded result](results/before-after.png)
+**Example 1 — Monitor lizard (main presentation example)**
 
-The final composition combines independent subject and background grading, background blur, vignette, and chromatic aberration.
+![Monitor lizard before and after color grading](results/before-after.png)
+
+**Example 2 — Dog (additional notebook example)**
+
+![Dog before and after color grading](results/dog-before-after.png)
+
+Both examples demonstrate independent subject and background grading, background blur, vignette, and chromatic aberration.
 
 ### Background Effects
 
-![Original, color graded, blurred, sepia, black and white, oil-painting, stylized, and pixelated background results](results/background-effects.png)
+**Example 1 — Monitor lizard**
+
+![Monitor lizard background effects from the original presentation](results/background-effects.png)
+
+**Example 2 — Dog**
+
+![Dog background effects from the notebook](results/dog-background-effects.png)
 
 ### Independent Subject and Background Layers
 
-![Subject-graded and background-graded image layers](results/subject-background-layers.png)
+**Example 1 — Monitor lizard**
 
-These figures are original saved outputs of the project notebook. They illustrate visual effects on the example input and are not quantitative performance or image quality benchmarks.
+![Monitor lizard subject and background layers](results/subject-background-layers.png)
+
+**Example 2 — Dog**
+
+![Dog subject and background layers](results/dog-subject-background-layers.png)
+
+The monitor lizard figures are original results from the project presentation (slides 9, 12, and 13). The dog figures are original saved outputs of the included notebook. These figures illustrate visual effects on two example images rather than quantitative performance or image-quality benchmarks.
 
 ## Project Features
 
@@ -90,7 +108,10 @@ AI-Image-Color-Grading/
 ├── results/
 │   ├── before-after.png
 │   ├── background-effects.png
-│   └── subject-background-layers.png
+│   ├── subject-background-layers.png
+│   ├── dog-before-after.png
+│   ├── dog-background-effects.png
+│   └── dog-subject-background-layers.png
 ├── requirements.txt
 ├── .gitignore
 └── README.md
